@@ -1,0 +1,608 @@
+[
+  {
+    "fonte": "tribunal.csv",
+    "registro": "arquivo",
+    "status": "corrigido",
+    "motivo": "Leitura CP1252 e ponto e virgula; divergencia do leiaute",
+    "original": "UTF-8 e virgula",
+    "corrigido": "CP1252 e ponto e virgula"
+  },
+  {
+    "fonte": "tribunal.csv",
+    "registro": 2,
+    "status": "corrigido",
+    "motivo": "Normalizacao de cadastro",
+    "original": {
+      "numero_processo": "0012345-10.2019.8.26.0053",
+      "ente_devedor": "Município de São Paulo",
+      "valor_face": "45.000,00"
+    },
+    "corrigido": {
+      "numero_processo": "0012345-10.2019.8.26.0053",
+      "ente_devedor": "Município de São Paulo",
+      "valor_face": "45000.00",
+      "cnj": "00123451020198260053",
+      "ente": "Município de São Paulo"
+    }
+  },
+  {
+    "fonte": "tribunal.csv",
+    "registro": 3,
+    "status": "corrigido",
+    "motivo": "Normalizacao de cadastro",
+    "original": {
+      "numero_processo": "0023456-21.2020.8.26.0053",
+      "ente_devedor": "Município de São Paulo",
+      "valor_face": "30.000,00"
+    },
+    "corrigido": {
+      "numero_processo": "0023456-21.2020.8.26.0053",
+      "ente_devedor": "Município de São Paulo",
+      "valor_face": "30000.00",
+      "cnj": "00234562120208260053",
+      "ente": "Município de São Paulo"
+    }
+  },
+  {
+    "fonte": "tribunal.csv",
+    "registro": 4,
+    "status": "corrigido",
+    "motivo": "Normalizacao de cadastro",
+    "original": {
+      "numero_processo": "0034567-32.2018.8.26.0405",
+      "ente_devedor": "Estado de São Paulo",
+      "valor_face": "12.500,00"
+    },
+    "corrigido": {
+      "numero_processo": "0034567-32.2018.8.26.0405",
+      "ente_devedor": "Estado de São Paulo",
+      "valor_face": "12500.00",
+      "cnj": "00345673220188260405",
+      "ente": "Estado de São Paulo"
+    }
+  },
+  {
+    "fonte": "tribunal.csv",
+    "registro": 5,
+    "status": "corrigido",
+    "motivo": "Normalizacao de cadastro",
+    "original": {
+      "numero_processo": "0045678-43.2021.5.02.0011",
+      "ente_devedor": "União",
+      "valor_face": "9.800,00"
+    },
+    "corrigido": {
+      "numero_processo": "0045678-43.2021.5.02.0011",
+      "ente_devedor": "União",
+      "valor_face": "9800.00",
+      "cnj": "00456784320215020011",
+      "ente": "União"
+    }
+  },
+  {
+    "fonte": "tribunal.csv",
+    "registro": 6,
+    "status": "corrigido",
+    "motivo": "Normalizacao de cadastro",
+    "original": {
+      "numero_processo": "0067890-65.2016.8.26.0053",
+      "ente_devedor": "Município de São Paulo",
+      "valor_face": "7.000,00"
+    },
+    "corrigido": {
+      "numero_processo": "0067890-65.2016.8.26.0053",
+      "ente_devedor": "Município de São Paulo",
+      "valor_face": "7000.00",
+      "cnj": "00678906520168260053",
+      "ente": "Município de São Paulo"
+    }
+  },
+  {
+    "fonte": "hub.csv",
+    "registro": 2,
+    "status": "corrigido",
+    "motivo": "Normalizacao de cadastro",
+    "original": {
+      "processo": "0012345-10.2019.8.26.0053",
+      "ente": "MUNICIPIO DE SAO PAULO",
+      "valor_face": "45000.00",
+      "apresentado_em": "2025-04-02",
+      "prazo_pagamento": "2027-12-31"
+    },
+    "corrigido": {
+      "processo": "0012345-10.2019.8.26.0053",
+      "ente": "MUNICIPIO DE SAO PAULO",
+      "valor_face": "45000.00",
+      "apresentado_em": "2025-04-02",
+      "prazo_pagamento": "2027-12-31",
+      "cnj": "00123451020198260053"
+    }
+  },
+  {
+    "fonte": "hub.csv",
+    "registro": 4,
+    "status": "corrigido",
+    "motivo": "Normalizacao de cadastro",
+    "original": {
+      "processo": "0034567-32.2018.8.26.0405",
+      "ente": "Estado de São Paulo",
+      "valor_face": "12500.00",
+      "apresentado_em": "2024-02-29",
+      "prazo_pagamento": "2025-12-31"
+    },
+    "corrigido": {
+      "processo": "0034567-32.2018.8.26.0405",
+      "ente": "Estado de São Paulo",
+      "valor_face": "12500.00",
+      "apresentado_em": "2024-02-29",
+      "prazo_pagamento": "2025-12-31",
+      "cnj": "00345673220188260405"
+    }
+  },
+  {
+    "fonte": "hub.csv",
+    "registro": 5,
+    "status": "corrigido",
+    "motivo": "Normalizacao de cadastro",
+    "original": {
+      "processo": "0045678-43.2021.5.02.0011",
+      "ente": "Município de Santos",
+      "valor_face": "9800.00",
+      "apresentado_em": "2025-04-02T23:30:00-03:00",
+      "prazo_pagamento": "2026-12-31"
+    },
+    "corrigido": {
+      "processo": "0045678-43.2021.5.02.0011",
+      "ente": "Município de Santos",
+      "valor_face": "9800.00",
+      "apresentado_em": "2025-04-02T23:30:00-03:00",
+      "prazo_pagamento": "2026-12-31",
+      "cnj": "00456784320215020011"
+    }
+  },
+  {
+    "fonte": "hub.csv",
+    "registro": 6,
+    "status": "corrigido",
+    "motivo": "Normalizacao de cadastro",
+    "original": {
+      "processo": "0056789-54.2017.4.03.6100",
+      "ente": "Estado de São Paulo",
+      "valor_face": "22000.00",
+      "apresentado_em": "2025-04-03T01:00:00Z",
+      "prazo_pagamento": "2027-12-31"
+    },
+    "corrigido": {
+      "processo": "0056789-54.2017.4.03.6100",
+      "ente": "Estado de São Paulo",
+      "valor_face": "22000.00",
+      "apresentado_em": "2025-04-03T01:00:00Z",
+      "prazo_pagamento": "2027-12-31",
+      "cnj": "00567895420174036100"
+    }
+  },
+  {
+    "fonte": "pagamentos.json",
+    "registro": 4,
+    "status": "descartado",
+    "motivo": "Duplicata identica",
+    "original": {
+      "evento_id": "ev-002",
+      "processo": "0012345-10.2019.8.26.0053",
+      "valor": "2.500,50",
+      "data_pagamento": "10/04/2025",
+      "tipo": "pagamento",
+      "atualizado_em": "2025-04-10T09:00:00-03:00"
+    },
+    "corrigido": {
+      "registro_mantido": 2
+    }
+  },
+  {
+    "fonte": "pagamentos.json",
+    "registro": 9,
+    "status": "incerto",
+    "motivo": "Versoes divergentes; nenhuma contabilizada",
+    "original": {
+      "registro_anterior": 1,
+      "anterior": {
+        "evento_id": "ev-001",
+        "processo": "0012345-10.2019.8.26.0053",
+        "valor": "15000.0",
+        "data_pagamento": "2025-03-10",
+        "tipo": "pagamento",
+        "atualizado_em": "2025-03-10T10:00:00-03:00"
+      },
+      "recebido": {
+        "evento_id": "ev-001",
+        "processo": "0012345-10.2019.8.26.0053",
+        "valor": "15500.0",
+        "data_pagamento": "2025-03-10",
+        "tipo": "pagamento",
+        "atualizado_em": "2025-03-11T09:00:00-03:00"
+      }
+    },
+    "corrigido": null
+  },
+  {
+    "fonte": "pagamentos.json",
+    "registro": 2,
+    "status": "corrigido",
+    "motivo": "Normalizacao de processo, valor ou data",
+    "original": {
+      "evento_id": "ev-002",
+      "processo": "0012345-10.2019.8.26.0053",
+      "valor": "2.500,50",
+      "data_pagamento": "10/04/2025",
+      "tipo": "pagamento",
+      "atualizado_em": "2025-04-10T09:00:00-03:00"
+    },
+    "corrigido": {
+      "evento_id": "ev-002",
+      "processo": "00123451020198260053",
+      "valor": "2500.50",
+      "data_pagamento": "2025-04-10",
+      "tipo": "pagamento",
+      "atualizado_em": "2025-04-10T09:00:00-03:00"
+    }
+  },
+  {
+    "fonte": "pagamentos.json",
+    "registro": 3,
+    "status": "corrigido",
+    "motivo": "Normalizacao de processo, valor ou data",
+    "original": {
+      "evento_id": "ev-003",
+      "processo": "0023456-21.2020.8.26.0053",
+      "valor": 8000,
+      "data_pagamento": "2025-05-02",
+      "tipo": "pagamento",
+      "atualizado_em": "2025-05-02T11:00:00-03:00"
+    },
+    "corrigido": {
+      "evento_id": "ev-003",
+      "processo": "00234562120208260053",
+      "valor": "8000.00",
+      "data_pagamento": "2025-05-02",
+      "tipo": "pagamento",
+      "atualizado_em": "2025-05-02T11:00:00-03:00"
+    }
+  },
+  {
+    "fonte": "pagamentos.json",
+    "registro": 5,
+    "status": "descartado",
+    "motivo": "Valor ausente ou invalido",
+    "original": {
+      "evento_id": "ev-004",
+      "processo": "0023456-21.2020.8.26.0053",
+      "valor": null,
+      "data_pagamento": "2025-05-03",
+      "tipo": "pagamento",
+      "atualizado_em": "2025-05-03T08:00:00-03:00"
+    },
+    "corrigido": null
+  },
+  {
+    "fonte": "pagamentos.json",
+    "registro": 7,
+    "status": "corrigido",
+    "motivo": "Normalizacao de processo, valor ou data",
+    "original": {
+      "evento_id": "ev-006",
+      "processo": "0034567-32.2018.8.26.0405",
+      "valor": 5000,
+      "data_pagamento": "2025-02-20",
+      "tipo": "pagamento",
+      "atualizado_em": "2025-02-20T10:00:00-03:00"
+    },
+    "corrigido": {
+      "evento_id": "ev-006",
+      "processo": "00345673220188260405",
+      "valor": "5000.00",
+      "data_pagamento": "2025-02-20",
+      "tipo": "pagamento",
+      "atualizado_em": "2025-02-20T10:00:00-03:00"
+    }
+  },
+  {
+    "fonte": "pagamentos.json",
+    "registro": 8,
+    "status": "incerto",
+    "motivo": "Tipo sem regra confirmada",
+    "original": {
+      "evento_id": "ev-007",
+      "processo": "0034567-32.2018.8.26.0405",
+      "valor": 5000,
+      "data_pagamento": "2025-02-21",
+      "tipo": "estorno",
+      "atualizado_em": "2025-02-21T10:00:00-03:00"
+    },
+    "corrigido": null
+  },
+  {
+    "fonte": "pagamentos.json",
+    "registro": 10,
+    "status": "corrigido",
+    "motivo": "Normalizacao de processo, valor ou data",
+    "original": {
+      "evento_id": "ev-008",
+      "processo": "0045678-43.2021.5.02.0011",
+      "valor": 3000,
+      "data_pagamento": "2025-07-15",
+      "tipo": "pagamento",
+      "atualizado_em": "2025-07-15T10:00:00-03:00"
+    },
+    "corrigido": {
+      "evento_id": "ev-008",
+      "processo": "00456784320215020011",
+      "valor": "3000.00",
+      "data_pagamento": "2025-07-15",
+      "tipo": "pagamento",
+      "atualizado_em": "2025-07-15T10:00:00-03:00"
+    }
+  },
+  {
+    "fonte": "pagamentos.json",
+    "registro": 11,
+    "status": "descartado",
+    "motivo": "Valor fora do intervalo positivo permitido",
+    "original": {
+      "evento_id": "ev-009",
+      "processo": "0056789-54.2017.4.03.6100",
+      "valor": -200,
+      "data_pagamento": "2025-07-20",
+      "tipo": "pagamento",
+      "atualizado_em": "2025-07-20T10:00:00-03:00"
+    },
+    "corrigido": null
+  },
+  {
+    "fonte": "pagamentos.json",
+    "registro": 12,
+    "status": "descartado",
+    "motivo": "Formato CNJ invalido",
+    "original": {
+      "evento_id": "ev-010",
+      "processo": "",
+      "valor": 750,
+      "data_pagamento": "2025-08-01",
+      "tipo": "pagamento",
+      "atualizado_em": "2025-08-01T10:00:00-03:00"
+    },
+    "corrigido": null
+  },
+  {
+    "fonte": "pagamentos.json",
+    "registro": 13,
+    "status": "corrigido",
+    "motivo": "Normalizacao de processo, valor ou data",
+    "original": {
+      "evento_id": "ev-011",
+      "processo": "0067890-65.2016.8.26.0053",
+      "valor": 4000,
+      "data_pagamento": "2025-08-10",
+      "tipo": "pagamento",
+      "atualizado_em": "2025-08-10T10:00:00-03:00"
+    },
+    "corrigido": {
+      "evento_id": "ev-011",
+      "processo": "00678906520168260053",
+      "valor": "4000.00",
+      "data_pagamento": "2025-08-10",
+      "tipo": "pagamento",
+      "atualizado_em": "2025-08-10T10:00:00-03:00"
+    }
+  },
+  {
+    "fonte": "apresentacoes.json",
+    "registro": 1,
+    "status": "corrigido",
+    "motivo": "Prazo calculado pela regra do case",
+    "original": {
+      "processo": "0012345-10.2019.8.26.0053",
+      "apresentado_em": "2025-04-02"
+    },
+    "corrigido": {
+      "prazo_hipotese_UTC_menos_3": "2026-12-31"
+    }
+  },
+  {
+    "fonte": "apresentacoes.json",
+    "registro": 2,
+    "status": "corrigido",
+    "motivo": "Prazo calculado pela regra do case",
+    "original": {
+      "processo": "0023456-21.2020.8.26.0053",
+      "apresentado_em": "2025-04-03"
+    },
+    "corrigido": {
+      "prazo_hipotese_UTC_menos_3": "2027-12-31"
+    }
+  },
+  {
+    "fonte": "apresentacoes.json",
+    "registro": 3,
+    "status": "corrigido",
+    "motivo": "Prazo calculado pela regra do case",
+    "original": {
+      "processo": "0034567-32.2018.8.26.0405",
+      "apresentado_em": "2024-02-29"
+    },
+    "corrigido": {
+      "prazo_hipotese_UTC_menos_3": "2025-12-31"
+    }
+  },
+  {
+    "fonte": "apresentacoes.json",
+    "registro": 4,
+    "status": "incerto",
+    "motivo": "Prazo depende do fuso de negocio",
+    "original": {
+      "processo": "0045678-43.2021.5.02.0011",
+      "apresentado_em": "2025-04-02T23:30:00-03:00"
+    },
+    "corrigido": {
+      "prazo_hipotese_UTC_menos_3": "2026-12-31"
+    }
+  },
+  {
+    "fonte": "apresentacoes.json",
+    "registro": 5,
+    "status": "incerto",
+    "motivo": "Prazo depende do fuso de negocio",
+    "original": {
+      "processo": "0056789-54.2017.4.03.6100",
+      "apresentado_em": "2025-04-03T01:00:00Z"
+    },
+    "corrigido": {
+      "prazo_hipotese_UTC_menos_3": "2026-12-31"
+    }
+  },
+  {
+    "fonte": "apresentacoes.json",
+    "registro": 6,
+    "status": "corrigido",
+    "motivo": "Prazo calculado pela regra do case",
+    "original": {
+      "processo": "0067890-65.2016.8.26.0053",
+      "apresentado_em": "2023-12-31"
+    },
+    "corrigido": {
+      "prazo_hipotese_UTC_menos_3": "2025-12-31"
+    }
+  },
+  {
+    "fonte": "conciliacao",
+    "registro": "00123451020198260053",
+    "status": "corrigido",
+    "motivo": "Diferenca textual do ente",
+    "original": "MUNICIPIO DE SAO PAULO",
+    "corrigido": "Município de São Paulo"
+  },
+  {
+    "fonte": "conciliacao",
+    "registro": "00123451020198260053",
+    "status": "corrigido",
+    "motivo": "Prazo recalculado",
+    "original": "2027-12-31",
+    "corrigido": "2026-12-31"
+  },
+  {
+    "fonte": "conciliacao",
+    "registro": "00123451020198260053",
+    "status": "incerto",
+    "motivo": "Prazo do hub divergente",
+    "original": {
+      "tribunal": {
+        "numero_processo": "0012345-10.2019.8.26.0053",
+        "ente_devedor": "Município de São Paulo",
+        "valor_face": "45000.00",
+        "cnj": "00123451020198260053",
+        "ente": "Município de São Paulo"
+      },
+      "hub": {
+        "processo": "0012345-10.2019.8.26.0053",
+        "ente": "MUNICIPIO DE SAO PAULO",
+        "valor_face": "45000.00",
+        "apresentado_em": "2025-04-02",
+        "prazo_pagamento": "2027-12-31",
+        "cnj": "00123451020198260053"
+      }
+    },
+    "corrigido": {
+      "prazo_calculado": "2026-12-31"
+    }
+  },
+  {
+    "fonte": "conciliacao",
+    "registro": "00234562120208260053",
+    "status": "incerto",
+    "motivo": "Valor de face divergente",
+    "original": {
+      "tribunal": {
+        "numero_processo": "0023456-21.2020.8.26.0053",
+        "ente_devedor": "Município de São Paulo",
+        "valor_face": "30000.00",
+        "cnj": "00234562120208260053",
+        "ente": "Município de São Paulo"
+      },
+      "hub": {
+        "processo": "00234562120208260053",
+        "ente": "Município de São Paulo",
+        "valor_face": "31000.00",
+        "apresentado_em": "2025-04-03",
+        "prazo_pagamento": "2027-12-31",
+        "cnj": "00234562120208260053"
+      }
+    },
+    "corrigido": {
+      "prazo_calculado": "2027-12-31"
+    }
+  },
+  {
+    "fonte": "conciliacao",
+    "registro": "00456784320215020011",
+    "status": "incerto",
+    "motivo": "Ente divergente; Prazo incerto ou ausente",
+    "original": {
+      "tribunal": {
+        "numero_processo": "0045678-43.2021.5.02.0011",
+        "ente_devedor": "União",
+        "valor_face": "9800.00",
+        "cnj": "00456784320215020011",
+        "ente": "União"
+      },
+      "hub": {
+        "processo": "0045678-43.2021.5.02.0011",
+        "ente": "Município de Santos",
+        "valor_face": "9800.00",
+        "apresentado_em": "2025-04-02T23:30:00-03:00",
+        "prazo_pagamento": "2026-12-31",
+        "cnj": "00456784320215020011"
+      }
+    },
+    "corrigido": {
+      "prazo_calculado": null
+    }
+  },
+  {
+    "fonte": "conciliacao",
+    "registro": "00567895420174036100",
+    "status": "incerto",
+    "motivo": "Ausente no tribunal; Prazo incerto ou ausente",
+    "original": {
+      "tribunal": null,
+      "hub": {
+        "processo": "0056789-54.2017.4.03.6100",
+        "ente": "Estado de São Paulo",
+        "valor_face": "22000.00",
+        "apresentado_em": "2025-04-03T01:00:00Z",
+        "prazo_pagamento": "2027-12-31",
+        "cnj": "00567895420174036100"
+      }
+    },
+    "corrigido": {
+      "prazo_calculado": null
+    }
+  },
+  {
+    "fonte": "conciliacao",
+    "registro": "00678906520168260053",
+    "status": "incerto",
+    "motivo": "Ausente no hub",
+    "original": {
+      "tribunal": {
+        "numero_processo": "0067890-65.2016.8.26.0053",
+        "ente_devedor": "Município de São Paulo",
+        "valor_face": "7000.00",
+        "cnj": "00678906520168260053",
+        "ente": "Município de São Paulo"
+      },
+      "hub": null
+    },
+    "corrigido": {
+      "prazo_calculado": "2025-12-31"
+    }
+  }
+]

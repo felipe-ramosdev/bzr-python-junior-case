@@ -1,0 +1,84 @@
+# BZR Group — Desafio Técnico Python Júnior
+
+O case apresenta inconsistências na importação de pagamentos e na comparação de precatórios entre tribunal e hub. A solução lê os arquivos recebidos, normaliza os dados, separa registros inválidos ou incertos e produz subtotais e uma conciliação rastreável, preservando as fontes.
+
+**Funcionalidades:** tratamento de duplicatas e conflitos, validação de valores e datas, cálculo de prazos e comparação dos cadastros com relatório de auditoria.
+
+**Tecnologias:** Python e bibliotecas nativas, incluindo `csv`, `json`, `decimal`, `datetime`, `pathlib` e `unittest`.
+
+## Estrutura
+
+```text
+main.py                    # leitura, tratamento, conciliação e exportação
+test_main.py               # testes com unittest
+dados/                     # quatro arquivos originais de entrada
+resultados/                # saídas reproduzíveis do programa
+DIAGNOSTICO.md             # evidências, impactos, prevenção e dúvidas
+prevencao.sql              # proposta de prevenção para PostgreSQL
+schema.sql                 # esquema original fornecido
+ENUNCIADO.md               # requisitos originais
+DOCUMENTACAO_TRIBUNAL.md   # leiaute recebido
+.gitignore
+```
+
+## Execução
+
+Python **3.10 ou superior**, sem dependências externas. Execute no diretório que contém este README e `main.py`, a raiz do repositório:
+
+```sh
+python main.py
+python -m unittest -v
+```
+
+Não é necessário instalar pacotes nem configurar banco de dados. A reexecução sobrescreve as saídas, sem acumular valores de execuções anteriores. Os arquivos de `dados/` são somente lidos.
+
+## Saídas em `resultados/`
+
+| Arquivo | Conteúdo |
+|---|---|
+| `pagamentos_tratados.csv` | Eventos aceitos, com CNJ e valores normalizados. |
+| `base_tratada.csv` | Cadastro do tribunal como referência provisória, prazos e subtotais por processo. |
+| `conciliacao.csv` | Comparação de cadastros, valores de face e prazos, incluindo processos ausentes. |
+| `auditoria.json` | Fonte, registro ou CNJ, decisão, motivo e valores de origem/corrigidos. |
+
+Ao abrir CSV em planilha, importe a coluna do processo como texto para preservar zeros iniciais.
+
+## Resultados verificados
+
+Execuções pelo Codex em **27/11/2026**, com **Python 3.14.2**:
+
+| Medida | Resultado |
+|---|---:|
+| Registros físicos em `pagamentos.json` | 13 |
+| Identificadores únicos | 11 |
+| Eventos aceitos | 6 |
+| Cópias idênticas descartadas | 1 |
+| Eventos inválidos | 3 |
+| Identificadores em dúvida | 2 |
+| Processos no cadastro do tribunal | 5 |
+| Ocorrências de auditoria | 34 |
+| Subtotal bruto parcial aceito | R$ 23.700,50 |
+| Testes aprovados / falhas / erros | 19 / 0 / 0 |
+
+Os valores foram conferidos separadamente em centavos inteiros, sem usar as funções do projeto. Duas execuções produziram arquivos idênticos, e os hashes SHA-256 das fontes permaneceram iguais. As novas validações não acrescentam ocorrências nesta amostra, pois não há tipos inválidos em `atualizado_em` nem divergências entre as apresentações informadas nas duas fontes.
+
+## Decisões e limites
+
+- Dinheiro é tratado com `Decimal`, sem arredondar silenciosamente frações de centavo. CNJs são textos de 20 dígitos; a estrutura é validada, mas os dígitos verificadores não são conferidos neste case fictício.
+- Duplicatas idênticas são descartadas. As duas versões divergentes de `ev-001` ficam fora da contabilização; a atualização mais recente não é escolhida sem contrato de substituição.
+- O estorno `ev-007` fica em dúvida, sem subtração automática. **O subtotal não representa saldo histórico definitivo nem pagamento líquido após estornos.**
+- O corte de 2 de abril é inclusivo, conforme o enunciado. UTC−3 é uma hipótese de comparação; prazos dependentes do fuso de negócio ficam vazios.
+- A apresentação do hub é validada e comparada com `apresentacoes.json`. Diferenças de data ou representação de fuso são auditadas e deixam o prazo definitivo vazio, sem substituir as fontes.
+- A leitura CP1252 e o separador `;` do tribunal correspondem aos bytes recebidos, apesar da documentação indicar UTF-8 e vírgula. Mudanças de leiaute exigem revisão.
+- A repetibilidade comprovada é do processamento em arquivos. Não há importação em banco, gravação atômica das quatro saídas ou validação de todo possível leiaute externo.
+
+Consulte [DIAGNOSTICO.md](DIAGNOSTICO.md) para evidências, impactos, perguntas e prevenção. [prevencao.sql](prevencao.sql) é uma proposta analisada estaticamente, **não executada em PostgreSQL**. Os dados são fictícios.
+
+## Uso de inteligência artificial
+
+ChatGPT e Codex foram utilizados como ferramentas de apoio à interpretação, elaboração, implementação, revisão, testes e auditoria.
+
+- **Atuação confirmada do candidato nesta preparação:** forneceu instruções e solicitou a revisão e as correções. Não há confirmação de implementação individual ou de verificações pessoais de execução e conferência.
+- **Trabalho com assistência de IA:** investigação dos dados, elaboração do código, testes, diagnóstico e documentação; as correções finais foram aplicadas pelo Codex.
+- **Executado pelo Codex:** programa, 19 testes automatizados, comparação entre reexecuções, conferência financeira independente e comparação dos hashes das fontes.
+- **Verificações pessoais do candidato:** ainda não confirmadas neste registro. As execuções relatadas acima não devem ser atribuídas ao candidato nem tomadas como evidência de domínio individual do código.

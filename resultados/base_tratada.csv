@@ -1,0 +1,6 @@
+processo,ente_tribunal,valor_face_tribunal,prazo_calculado,subtotal_eventos_aceitos,status
+00123451020198260053,Município de São Paulo,45000.00,2026-12-31,2500.50,PARCIAL - nao representa saldo historico; revisar auditoria
+00234562120208260053,Município de São Paulo,30000.00,2027-12-31,9200.00,PARCIAL - nao representa saldo historico; revisar auditoria
+00345673220188260405,Estado de São Paulo,12500.00,2025-12-31,5000.00,PARCIAL - nao representa saldo historico; revisar auditoria
+00456784320215020011,União,9800.00,,3000.00,PARCIAL - nao representa saldo historico; revisar auditoria
+00678906520168260053,Município de São Paulo,7000.00,2025-12-31,4000.00,PARCIAL - nao representa saldo historico; revisar auditoria
