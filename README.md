@@ -76,9 +76,12 @@ Consulte [DIAGNOSTICO.md](DIAGNOSTICO.md) para evidências, impactos, perguntas 
 
 ## Uso de inteligência artificial
 
-ChatGPT e Codex foram utilizados como ferramentas de apoio à interpretação, elaboração, implementação, revisão, testes e auditoria.
+Utilizei ChatGPT e Codex como ferramentas de apoio à interpretação do desafio, elaboração e implementação da solução, revisão do código, documentação e testes automatizados.
 
-- **Atuação confirmada do candidato nesta preparação:** forneceu instruções e solicitou a revisão e as correções. Não há confirmação de implementação individual ou de verificações pessoais de execução e conferência.
-- **Trabalho com assistência de IA:** investigação dos dados, elaboração do código, testes, diagnóstico e documentação; as correções finais foram aplicadas pelo Codex.
-- **Executado pelo Codex:** programa, 19 testes automatizados, comparação entre reexecuções, conferência financeira independente e comparação dos hashes das fontes.
-- **Verificações pessoais do candidato:** ainda não confirmadas neste registro. As execuções relatadas acima não devem ser atribuídas ao candidato nem tomadas como evidência de domínio individual do código.
+Para verificar a solução produzida com auxílio de IA, realizei pessoalmente a clonagem do repositório publicado, a execução do programa Python e dos testes automatizados, além da conferência dos arquivos de saída.
+
+Também executei novamente o processamento e comparei os hashes SHA-256 dos resultados, verificando a consistência das saídas entre execuções.
+
+As verificações automatizadas realizadas com apoio do Codex incluíram a conferência financeira independente, a preservação dos arquivos originais e a validação dos cenários de maior risco.
+
+As decisões relacionadas a versões divergentes, estornos e fusos horários foram mantidas explicitamente documentadas, evitando assumir regras de negócio não confirmadas.
