@@ -2,6 +2,12 @@
 
 O case apresenta inconsistências na importação de pagamentos e na comparação de precatórios entre tribunal e hub. A solução lê os arquivos recebidos, normaliza os dados, separa registros inválidos ou incertos e produz subtotais e uma conciliação rastreável, preservando as fontes.
 
+## Abordagem de desenvolvimento
+
+Iniciei a solução pela leitura dos arquivos JSON e pela lógica de identificação de duplicidades, utilizando funções, listas, dicionários e condicionais. Participei da escolha de bibliotecas nativas, incluindo `json` e `Decimal`, e da construção progressiva da lógica inicial. A implementação evoluiu com assistência de ChatGPT e Codex nas validações adicionais, nos testes e na documentação.
+
+## Funcionalidades e tecnologias
+
 **Funcionalidades:** tratamento de duplicatas e conflitos, validação de valores e datas, cálculo de prazos e comparação dos cadastros com relatório de auditoria.
 
 **Tecnologias:** Python e bibliotecas nativas, incluindo `csv`, `json`, `decimal`, `datetime`, `pathlib` e `unittest`.
@@ -45,7 +51,7 @@ Ao abrir CSV em planilha, importe a coluna do processo como texto para preservar
 
 ## Resultados verificados
 
-Execuções pelo Codex em **27/11/2026**, com **Python 3.14.2**:
+Resultados verificados pelo Codex e conferidos pessoalmente em um clone independente do GitHub em **27/11/2026**, com **Python 3.14.2**:
 
 | Medida | Resultado |
 |---|---:|
@@ -60,7 +66,7 @@ Execuções pelo Codex em **27/11/2026**, com **Python 3.14.2**:
 | Subtotal bruto parcial aceito | R$ 23.700,50 |
 | Testes aprovados / falhas / erros | 19 / 0 / 0 |
 
-Os valores foram conferidos separadamente em centavos inteiros, sem usar as funções do projeto. Duas execuções produziram arquivos idênticos, e os hashes SHA-256 das fontes permaneceram iguais. As novas validações não acrescentam ocorrências nesta amostra, pois não há tipos inválidos em `atualizado_em` nem divergências entre as apresentações informadas nas duas fontes.
+Na validação pessoal, foram gerados os quatro arquivos de saída, conferidos os seis pagamentos aceitos e comparados os hashes SHA-256 dos resultados entre reexecuções, sem diferenças. Com apoio do Codex, os valores também foram conferidos separadamente em centavos inteiros, sem usar as funções do projeto, e a preservação das fontes foi verificada por SHA-256. As novas validações não acrescentam ocorrências nesta amostra, pois não há tipos inválidos em `atualizado_em` nem divergências entre as apresentações informadas nas duas fontes.
 
 ## Decisões e limites
 
@@ -76,7 +82,7 @@ Consulte [DIAGNOSTICO.md](DIAGNOSTICO.md) para evidências, impactos, perguntas 
 
 ## Uso de inteligência artificial
 
-Utilizei ChatGPT e Codex como ferramentas de apoio à interpretação do desafio, elaboração e implementação da solução, revisão do código, documentação e testes automatizados.
+Minha contribuição inicial envolveu a leitura de JSON, a identificação de duplicidades e a escolha de bibliotecas nativas, com construção progressiva da lógica. Utilizei ChatGPT e Codex como ferramentas de apoio à interpretação do desafio e à evolução da implementação, incluindo validações adicionais, revisão do código, documentação e testes automatizados.
 
 Para verificar a solução produzida com auxílio de IA, realizei pessoalmente a clonagem do repositório publicado, a execução do programa Python e dos testes automatizados, além da conferência dos arquivos de saída.
 
